@@ -51,40 +51,39 @@
 
 <h3>System</h3>
 
-|        **Keys**       | **Task**        |
-|:---------------------:|-----------------|
-| XF86AudioRaiseVolume  | Raise volume    |
-| XF86AudioLowerVolume  | Lower volume    |
-| XF86AudioMute         | Toggle volume   |
-| XF86AudioMicMute      | Toggle mic      |
-| XF86AudioPlay         | Play audio      |
-| XF86AudioNext         | Next audio      |
-| XF86AudioPrev         | Previous audio  |
-| XF86MonBrightnessUp   | Brightness up   |
+|        **Keys**       |     **Task**    |
+|:---------------------:|:---------------:|
+|  XF86AudioRaiseVolume |   Raise volume  |
+|  XF86AudioLowerVolume |   Lower volume  |
+|     XF86AudioMute     |  Toggle volume  |
+|    XF86AudioMicMute   |    Toggle mic   |
+|     XF86AudioPlay     |    Play audio   |
+|     XF86AudioNext     |    Next audio   |
+|     XF86AudioPrev     |  Previous audio |
+|  XF86MonBrightnessUp  |  Brightness up  |
 | XF86MonBrightnessDown | Brightness down |
-
 <h3>Client (local)</h3>
 
-|       **Keys**      | **Task**              |
-|:-------------------:|-----------------------|
-| Mod + Shift + h     | Swap left             |
-| Mod + Shift + j     | Swap down             |
-| Mod + Shift + k     | Swap up               |
-| Mod + Shift + l     | Swap right            |
-| Mod + h             | Focus left            |
-| Mod + j             | Focus down            |
-| Mod + k             | Focus up              |
-| Mod + l             | Focus right           |
-| Mod + q             | Close                 |
-| Mod + Ctrl + Space  | Toggle floating       |
-| Mod + f             | Toggle fullscreen     |
-| Mod + Ctrl + Return | Move to master        |
-| Mod + o             | Move to screen        |
-| Mod + n             | Minimize              |
-| Mod + Ctrl + m      | Maximize Vertically   |
-| Mod + Shift + m     | Maximize horizontally |
-| Mod + Tab           | Go back               |
-| Mod + Ctrl + n      | Restore minimized     |
+|       **Keys**      |        **Task**       |
+|:-------------------:|:---------------------:|
+|   Mod + Shift + h   |       Swap left       |
+|   Mod + Shift + j   |       Swap down       |
+|   Mod + Shift + k   |        Swap up        |
+|   Mod + Shift + l   |       Swap right      |
+|       Mod + h       |       Focus left      |
+|       Mod + j       |       Focus down      |
+|       Mod + k       |        Focus up       |
+|       Mod + l       |      Focus right      |
+|       Mod + q       |         Close         |
+|  Mod + Ctrl + Space |    Toggle floating    |
+|       Mod + f       |   Toggle fullscreen   |
+| Mod + Ctrl + Return |     Move to master    |
+|       Mod + o       |     Move to screen    |
+|       Mod + n       |        Minimize       |
+|    Mod + Ctrl + m   |  Maximize Vertically  |
+|   Mod + Shift + m   | Maximize horizontally |
+|      Mod + Tab      |        Go back        |
+|    Mod + Ctrl + n   |   Restore minimized   |
 
 
 
